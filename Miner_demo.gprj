@@ -1,0 +1,20 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NR-9C" pn="GW1NR-LV9QN88C6/I5">gw1nr9c-000</Device>
+    <FileList>
+        <File path="src/miner_single.sv" type="file.verilog" enable="1"/>
+        <File path="src/miner_uart_print.sv" type="file.verilog" enable="1"/>
+        <File path="src/sha256_core.sv" type="file.verilog" enable="1"/>
+        <File path="src/sha256_round.sv" type="file.verilog" enable="1"/>
+        <File path="src/sha256_schedule.sv" type="file.verilog" enable="1"/>
+        <File path="src/top.sv" type="file.verilog" enable="1"/>
+        <File path="src/uart_tx.sv" type="file.verilog" enable="1"/>
+        <File path="tb/tb_miner_single.sv" type="file.verilog" enable="0"/>
+        <File path="tb/tb_sha256.sv" type="file.verilog" enable="0"/>
+        <File path="src/top.cst" type="file.cst" enable="1"/>
+        <File path="src/top.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>

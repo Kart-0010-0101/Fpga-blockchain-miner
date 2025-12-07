@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="103" Alu="92" Lut="27" T_Register="2111(103)" T_Alu="674(92)" T_Lut="2413(27)">
+ <SubModule name="U_MINER" Register="358" Lut="79" T_Register="1681(358)" T_Alu="576(0)" T_Lut="2017(79)">
+  <SubModule name="U_CORE" Register="811" Alu="256" Lut="312" T_Register="1323(811)" T_Alu="576(256)" T_Lut="1938(312)">
+   <SubModule name="S" Register="512" Alu="96" Lut="1258" T_Register="512(512)" T_Alu="96(96)" T_Lut="1258(1258)"/>
+   <SubModule name="R" Alu="224" Lut="368" T_Alu="224(224)" T_Lut="368(368)"/>
+  </SubModule>
+ </SubModule>
+ <SubModule name="UPRINT" Register="305" Alu="6" Lut="331" T_Register="327(305)" T_Alu="6(6)" T_Lut="369(331)">
+  <SubModule name="UTX" Register="22" Lut="38" T_Register="22(22)" T_Lut="38(38)"/>
+ </SubModule>
+</Module>
